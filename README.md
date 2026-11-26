@@ -47,6 +47,3 @@ digit-classifier/
 - Use the larger MNIST dataset
 - Wrap `predict` in a small web app (FastAPI/Streamlit) with a drawing canvas
 
-## License
-
-MIT
